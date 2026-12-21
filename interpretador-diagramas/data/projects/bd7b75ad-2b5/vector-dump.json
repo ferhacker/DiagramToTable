@@ -1,0 +1,1482 @@
+{
+  "meta": {
+    "title": "6051-DU-18141-P     (CL.13 - EL. 222,00 - BL A1 - Diagrama Simplificado - Vertedouro)",
+    "originalName": "6051-DU-18141-P     (CL.13 - EL. 222,00 - BL A1 - Diagrama Simplificado - Vertedouro).pdf",
+    "projectNumber": "6058-DC-05003-P",
+    "date": "24/07/2009",
+    "diagramType": "single-line",
+    "updatedAt": "2026-12-20T22:27:05.921Z",
+    "pageSize": {
+      "width": 842,
+      "height": 595
+    }
+  },
+  "counts": {
+    "vectorTexts": 61,
+    "ocrTexts": 0,
+    "segments": 72,
+    "rects": 35,
+    "breakerRects": 0,
+    "buses": 1
+  },
+  "zones": [
+    {
+      "id": "zone-title",
+      "kind": "title_block",
+      "x": 35.5,
+      "y": 56.8,
+      "w": 772.3,
+      "h": 510.1
+    },
+    {
+      "id": "zone-notes",
+      "kind": "annotations",
+      "x": 35.5,
+      "y": 56.8,
+      "w": 772.3,
+      "h": 510.1
+    },
+    {
+      "id": "zone-diagram",
+      "kind": "diagram",
+      "x": 0,
+      "y": 0,
+      "w": 842,
+      "h": 595
+    }
+  ],
+  "segments": [
+    {
+      "x1": 665,
+      "y1": 468.4,
+      "x2": 659.2,
+      "y2": 475.3,
+      "length": 9.1,
+      "orientation": "diagonal"
+    },
+    {
+      "x1": 659.2,
+      "y1": 475.3,
+      "x2": 648.2,
+      "y2": 475.3,
+      "length": 10.9,
+      "orientation": "horizontal"
+    },
+    {
+      "x1": 648.2,
+      "y1": 475.3,
+      "x2": 656.6,
+      "y2": 468.4,
+      "length": 10.9,
+      "orientation": "diagonal"
+    },
+    {
+      "x1": 656.6,
+      "y1": 468.4,
+      "x2": 665,
+      "y2": 468.4,
+      "length": 8.4,
+      "orientation": "horizontal"
+    },
+    {
+      "x1": 666.6,
+      "y1": 468.4,
+      "x2": 672.5,
+      "y2": 475.3,
+      "length": 9.1,
+      "orientation": "diagonal"
+    },
+    {
+      "x1": 672.5,
+      "y1": 475.3,
+      "x2": 683.4,
+      "y2": 475.3,
+      "length": 10.9,
+      "orientation": "horizontal"
+    },
+    {
+      "x1": 683.4,
+      "y1": 475.3,
+      "x2": 675,
+      "y2": 468.4,
+      "length": 10.9,
+      "orientation": "diagonal"
+    },
+    {
+      "x1": 675,
+      "y1": 468.4,
+      "x2": 666.6,
+      "y2": 468.4,
+      "length": 8.4,
+      "orientation": "horizontal"
+    },
+    {
+      "x1": 583.9,
+      "y1": 164.3,
+      "x2": 651.5,
+      "y2": 164.3,
+      "length": 67.6,
+      "orientation": "horizontal"
+    },
+    {
+      "x1": 305.2,
+      "y1": 104.4,
+      "x2": 301.2,
+      "y2": 112.3,
+      "length": 8.9,
+      "orientation": "diagonal"
+    },
+    {
+      "x1": 301.2,
+      "y1": 112.3,
+      "x2": 297.2,
+      "y2": 104.4,
+      "length": 8.9,
+      "orientation": "diagonal"
+    },
+    {
+      "x1": 297.2,
+      "y1": 104.4,
+      "x2": 305.2,
+      "y2": 104.4,
+      "length": 7.9,
+      "orientation": "horizontal"
+    },
+    {
+      "x1": 301.2,
+      "y1": 107.8,
+      "x2": 301.2,
+      "y2": 137.5,
+      "length": 29.8,
+      "orientation": "vertical"
+    },
+    {
+      "x1": 301.2,
+      "y1": 151.7,
+      "x2": 301.2,
+      "y2": 178.6,
+      "length": 26.9,
+      "orientation": "vertical"
+    },
+    {
+      "x1": 301.2,
+      "y1": 195.6,
+      "x2": 301.2,
+      "y2": 235.3,
+      "length": 39.7,
+      "orientation": "vertical"
+    },
+    {
+      "x1": 517.9,
+      "y1": 235.3,
+      "x2": 82.6,
+      "y2": 235.3,
+      "length": 435.4,
+      "orientation": "horizontal"
+    },
+    {
+      "x1": 502.7,
+      "y1": 235.6,
+      "x2": 502.7,
+      "y2": 265.3,
+      "length": 29.8,
+      "orientation": "vertical"
+    },
+    {
+      "x1": 502.7,
+      "y1": 278.8,
+      "x2": 502.7,
+      "y2": 316,
+      "length": 37.2,
+      "orientation": "vertical"
+    },
+    {
+      "x1": 506.6,
+      "y1": 315,
+      "x2": 502.7,
+      "y2": 322.9,
+      "length": 8.9,
+      "orientation": "diagonal"
+    },
+    {
+      "x1": 502.7,
+      "y1": 322.9,
+      "x2": 498.7,
+      "y2": 315,
+      "length": 8.9,
+      "orientation": "diagonal"
+    },
+    {
+      "x1": 498.7,
+      "y1": 315,
+      "x2": 506.6,
+      "y2": 315,
+      "length": 7.9,
+      "orientation": "horizontal"
+    },
+    {
+      "x1": 410.4,
+      "y1": 235.6,
+      "x2": 410.4,
+      "y2": 265.3,
+      "length": 29.8,
+      "orientation": "vertical"
+    },
+    {
+      "x1": 410.4,
+      "y1": 278,
+      "x2": 410.4,
+      "y2": 315.2,
+      "length": 37.2,
+      "orientation": "vertical"
+    },
+    {
+      "x1": 414.4,
+      "y1": 314.3,
+      "x2": 410.4,
+      "y2": 322.2,
+      "length": 8.9,
+      "orientation": "diagonal"
+    },
+    {
+      "x1": 410.4,
+      "y1": 322.2,
+      "x2": 406.4,
+      "y2": 314.3,
+      "length": 8.9,
+      "orientation": "diagonal"
+    },
+    {
+      "x1": 406.4,
+      "y1": 314.3,
+      "x2": 414.4,
+      "y2": 314.3,
+      "length": 7.9,
+      "orientation": "horizontal"
+    },
+    {
+      "x1": 456.6,
+      "y1": 235.6,
+      "x2": 456.6,
+      "y2": 265.3,
+      "length": 29.8,
+      "orientation": "vertical"
+    },
+    {
+      "x1": 456.6,
+      "y1": 278,
+      "x2": 456.6,
+      "y2": 315.2,
+      "length": 37.2,
+      "orientation": "vertical"
+    },
+    {
+      "x1": 460.6,
+      "y1": 314.3,
+      "x2": 456.6,
+      "y2": 322.2,
+      "length": 8.9,
+      "orientation": "diagonal"
+    },
+    {
+      "x1": 456.6,
+      "y1": 322.2,
+      "x2": 452.6,
+      "y2": 314.3,
+      "length": 8.9,
+      "orientation": "diagonal"
+    },
+    {
+      "x1": 452.6,
+      "y1": 314.3,
+      "x2": 460.6,
+      "y2": 314.3,
+      "length": 7.9,
+      "orientation": "horizontal"
+    },
+    {
+      "x1": 364.3,
+      "y1": 235.6,
+      "x2": 364.3,
+      "y2": 265.3,
+      "length": 29.8,
+      "orientation": "vertical"
+    },
+    {
+      "x1": 364.3,
+      "y1": 278.4,
+      "x2": 364.3,
+      "y2": 315.6,
+      "length": 37.2,
+      "orientation": "vertical"
+    },
+    {
+      "x1": 368.3,
+      "y1": 314.6,
+      "x2": 364.3,
+      "y2": 322.6,
+      "length": 8.9,
+      "orientation": "diagonal"
+    },
+    {
+      "x1": 364.3,
+      "y1": 322.6,
+      "x2": 360.4,
+      "y2": 314.6,
+      "length": 8.9,
+      "orientation": "diagonal"
+    },
+    {
+      "x1": 360.4,
+      "y1": 314.6,
+      "x2": 368.3,
+      "y2": 314.6,
+      "length": 7.9,
+      "orientation": "horizontal"
+    },
+    {
+      "x1": 318.2,
+      "y1": 235.6,
+      "x2": 318.2,
+      "y2": 265.3,
+      "length": 29.8,
+      "orientation": "vertical"
+    },
+    {
+      "x1": 318.2,
+      "y1": 278.4,
+      "x2": 318.2,
+      "y2": 315.6,
+      "length": 37.2,
+      "orientation": "vertical"
+    },
+    {
+      "x1": 322.2,
+      "y1": 314.6,
+      "x2": 318.2,
+      "y2": 322.6,
+      "length": 8.9,
+      "orientation": "diagonal"
+    },
+    {
+      "x1": 318.2,
+      "y1": 322.6,
+      "x2": 314.3,
+      "y2": 314.6,
+      "length": 8.9,
+      "orientation": "diagonal"
+    },
+    {
+      "x1": 314.3,
+      "y1": 314.6,
+      "x2": 322.2,
+      "y2": 314.6,
+      "length": 7.9,
+      "orientation": "horizontal"
+    },
+    {
+      "x1": 272,
+      "y1": 235.6,
+      "x2": 272,
+      "y2": 265.3,
+      "length": 29.8,
+      "orientation": "vertical"
+    },
+    {
+      "x1": 272,
+      "y1": 278.4,
+      "x2": 272,
+      "y2": 315.6,
+      "length": 37.2,
+      "orientation": "vertical"
+    },
+    {
+      "x1": 276,
+      "y1": 314.6,
+      "x2": 272,
+      "y2": 322.6,
+      "length": 8.9,
+      "orientation": "diagonal"
+    },
+    {
+      "x1": 272,
+      "y1": 322.6,
+      "x2": 268.1,
+      "y2": 314.6,
+      "length": 8.9,
+      "orientation": "diagonal"
+    },
+    {
+      "x1": 268.1,
+      "y1": 314.6,
+      "x2": 276,
+      "y2": 314.6,
+      "length": 7.9,
+      "orientation": "horizontal"
+    },
+    {
+      "x1": 226,
+      "y1": 235.6,
+      "x2": 226,
+      "y2": 265.3,
+      "length": 29.8,
+      "orientation": "vertical"
+    },
+    {
+      "x1": 226,
+      "y1": 278.4,
+      "x2": 226,
+      "y2": 315.6,
+      "length": 37.2,
+      "orientation": "vertical"
+    },
+    {
+      "x1": 229.9,
+      "y1": 314.6,
+      "x2": 226,
+      "y2": 322.6,
+      "length": 8.9,
+      "orientation": "diagonal"
+    },
+    {
+      "x1": 226,
+      "y1": 322.6,
+      "x2": 222,
+      "y2": 314.6,
+      "length": 8.9,
+      "orientation": "diagonal"
+    },
+    {
+      "x1": 222,
+      "y1": 314.6,
+      "x2": 229.9,
+      "y2": 314.6,
+      "length": 7.9,
+      "orientation": "horizontal"
+    },
+    {
+      "x1": 87.6,
+      "y1": 235.6,
+      "x2": 87.6,
+      "y2": 265.3,
+      "length": 29.8,
+      "orientation": "vertical"
+    },
+    {
+      "x1": 87.6,
+      "y1": 278.4,
+      "x2": 87.6,
+      "y2": 315.6,
+      "length": 37.2,
+      "orientation": "vertical"
+    },
+    {
+      "x1": 91.6,
+      "y1": 314.6,
+      "x2": 87.6,
+      "y2": 322.6,
+      "length": 8.9,
+      "orientation": "diagonal"
+    },
+    {
+      "x1": 87.6,
+      "y1": 322.6,
+      "x2": 83.6,
+      "y2": 314.6,
+      "length": 8.9,
+      "orientation": "diagonal"
+    },
+    {
+      "x1": 83.6,
+      "y1": 314.6,
+      "x2": 91.6,
+      "y2": 314.6,
+      "length": 7.9,
+      "orientation": "horizontal"
+    },
+    {
+      "x1": 133.8,
+      "y1": 295.4,
+      "x2": 133.8,
+      "y2": 325.6,
+      "length": 30.1,
+      "orientation": "vertical"
+    },
+    {
+      "x1": 137.8,
+      "y1": 324.6,
+      "x2": 133.8,
+      "y2": 332.5,
+      "length": 8.9,
+      "orientation": "diagonal"
+    },
+    {
+      "x1": 133.8,
+      "y1": 332.5,
+      "x2": 129.8,
+      "y2": 324.6,
+      "length": 8.9,
+      "orientation": "diagonal"
+    },
+    {
+      "x1": 129.8,
+      "y1": 324.6,
+      "x2": 137.8,
+      "y2": 324.6,
+      "length": 7.9,
+      "orientation": "horizontal"
+    },
+    {
+      "x1": 129.6,
+      "y1": 292.6,
+      "x2": 138.1,
+      "y2": 292.6,
+      "length": 8.5,
+      "orientation": "horizontal"
+    },
+    {
+      "x1": 129.6,
+      "y1": 295.4,
+      "x2": 138.1,
+      "y2": 295.4,
+      "length": 8.5,
+      "orientation": "horizontal"
+    },
+    {
+      "x1": 133.8,
+      "y1": 278.4,
+      "x2": 133.8,
+      "y2": 292.2,
+      "length": 13.8,
+      "orientation": "vertical"
+    },
+    {
+      "x1": 133.8,
+      "y1": 235.6,
+      "x2": 133.8,
+      "y2": 265.3,
+      "length": 29.8,
+      "orientation": "vertical"
+    },
+    {
+      "x1": 180,
+      "y1": 295.4,
+      "x2": 180,
+      "y2": 325.6,
+      "length": 30.1,
+      "orientation": "vertical"
+    },
+    {
+      "x1": 184,
+      "y1": 324.6,
+      "x2": 180,
+      "y2": 332.5,
+      "length": 8.9,
+      "orientation": "diagonal"
+    },
+    {
+      "x1": 180,
+      "y1": 332.5,
+      "x2": 176,
+      "y2": 324.6,
+      "length": 8.9,
+      "orientation": "diagonal"
+    },
+    {
+      "x1": 176,
+      "y1": 324.6,
+      "x2": 184,
+      "y2": 324.6,
+      "length": 7.9,
+      "orientation": "horizontal"
+    },
+    {
+      "x1": 175.7,
+      "y1": 292.6,
+      "x2": 184.2,
+      "y2": 292.6,
+      "length": 8.5,
+      "orientation": "horizontal"
+    },
+    {
+      "x1": 175.7,
+      "y1": 295.4,
+      "x2": 184.2,
+      "y2": 295.4,
+      "length": 8.5,
+      "orientation": "horizontal"
+    },
+    {
+      "x1": 180,
+      "y1": 278.4,
+      "x2": 180,
+      "y2": 292.3,
+      "length": 13.9,
+      "orientation": "vertical"
+    },
+    {
+      "x1": 179.9,
+      "y1": 235.6,
+      "x2": 179.9,
+      "y2": 265.3,
+      "length": 29.8,
+      "orientation": "vertical"
+    }
+  ],
+  "texts": [
+    {
+      "id": "vt-0",
+      "source": "vector",
+      "str": "ANOTAÇÕES:",
+      "angleDeg": 0,
+      "isVertical": false,
+      "zone": "title_block",
+      "bbox": {
+        "x": 580.1,
+        "y": 62.4,
+        "w": 80.7,
+        "h": 14.4
+      }
+    },
+    {
+      "id": "vt-1",
+      "source": "vector",
+      "str": "QK",
+      "angleDeg": 0,
+      "isVertical": false,
+      "zone": "title_block",
+      "bbox": {
+        "x": 292.2,
+        "y": 72.8,
+        "w": 14.4,
+        "h": 12
+      }
+    },
+    {
+      "id": "vt-2",
+      "source": "vector",
+      "str": "52-",
+      "angleDeg": 0,
+      "isVertical": false,
+      "zone": "title_block",
+      "bbox": {
+        "x": 292.2,
+        "y": 84.8,
+        "w": 14.5,
+        "h": 12
+      }
+    },
+    {
+      "id": "vt-3",
+      "source": "vector",
+      "str": "42E CONTROLE MANUAL POR CHAVE SELETORA OU",
+      "angleDeg": 0,
+      "isVertical": false,
+      "zone": "title_block",
+      "bbox": {
+        "x": 583.9,
+        "y": 88.2,
+        "w": 204.9,
+        "h": 9.7
+      }
+    },
+    {
+      "id": "vt-4",
+      "source": "vector",
+      "str": "213",
+      "angleDeg": 0,
+      "isVertical": false,
+      "zone": "title_block",
+      "bbox": {
+        "x": 291.1,
+        "y": 96.8,
+        "w": 16.6,
+        "h": 12
+      }
+    },
+    {
+      "id": "vt-5",
+      "source": "vector",
+      "str": "POR FOTOCÉLULA",
+      "angleDeg": 0,
+      "isVertical": false,
+      "zone": "title_block",
+      "bbox": {
+        "x": 583.9,
+        "y": 97.8,
+        "w": 72.9,
+        "h": 9.7
+      }
+    },
+    {
+      "id": "vt-6",
+      "source": "vector",
+      "str": "OS DEMAIS CIRCUITOS SÃO DE CONTROLE MANUAL",
+      "angleDeg": 0,
+      "isVertical": false,
+      "zone": "title_block",
+      "bbox": {
+        "x": 583.9,
+        "y": 117,
+        "w": 205.4,
+        "h": 9.7
+      }
+    },
+    {
+      "id": "vt-7",
+      "source": "vector",
+      "str": "PELO PRÓPRIO DISJUNTOR DO QUADRO",
+      "angleDeg": 0,
+      "isVertical": false,
+      "zone": "title_block",
+      "bbox": {
+        "x": 583.9,
+        "y": 126.6,
+        "w": 160,
+        "h": 9.7
+      }
+    },
+    {
+      "id": "vt-8",
+      "source": "vector",
+      "str": "52.L3",
+      "angleDeg": 0,
+      "isVertical": false,
+      "zone": "title_block",
+      "bbox": {
+        "x": 310,
+        "y": 136.2,
+        "w": 25,
+        "h": 12
+      }
+    },
+    {
+      "id": "vt-9",
+      "source": "vector",
+      "str": "CL-11 DISY. 52.I.7 A TRAVÉS DEL CDTA2 (RESISTENCIA",
+      "angleDeg": 0,
+      "isVertical": false,
+      "zone": "title_block",
+      "bbox": {
+        "x": 583.9,
+        "y": 155.4,
+        "w": 214.3,
+        "h": 9.7
+      }
+    },
+    {
+      "id": "vt-10",
+      "source": "vector",
+      "str": "CUADRO CL.13A, UAR 01 y 02 (SISTEMA ADAS)",
+      "angleDeg": 90,
+      "isVertical": true,
+      "zone": "title_block",
+      "bbox": {
+        "x": 219.5,
+        "y": 161.2,
+        "w": 9.7,
+        "h": 180
+      }
+    },
+    {
+      "id": "vt-11",
+      "source": "vector",
+      "str": "TL 3",
+      "angleDeg": 0,
+      "isVertical": false,
+      "zone": "title_block",
+      "bbox": {
+        "x": 333.8,
+        "y": 163.3,
+        "w": 19.9,
+        "h": 12
+      }
+    },
+    {
+      "id": "vt-12",
+      "source": "vector",
+      "str": "DE CALENTAMIENTO, ILUMINACION Y TOMA",
+      "angleDeg": 0,
+      "isVertical": false,
+      "zone": "title_block",
+      "bbox": {
+        "x": 583.9,
+        "y": 165,
+        "w": 171.1,
+        "h": 9.7
+      }
+    },
+    {
+      "id": "vt-13",
+      "source": "vector",
+      "str": "CORRIENTE)",
+      "angleDeg": 0,
+      "isVertical": false,
+      "zone": "title_block",
+      "bbox": {
+        "x": 583.9,
+        "y": 174.6,
+        "w": 49.7,
+        "h": 9.7
+      }
+    },
+    {
+      "id": "vt-14",
+      "source": "vector",
+      "str": "75 kVA",
+      "angleDeg": 0,
+      "isVertical": false,
+      "zone": "title_block",
+      "bbox": {
+        "x": 333.8,
+        "y": 175.3,
+        "w": 32.2,
+        "h": 12
+      }
+    },
+    {
+      "id": "vt-15",
+      "source": "vector",
+      "str": "ILUMINACION MURO CENTRAL IZQUIERDO",
+      "angleDeg": 90,
+      "isVertical": true,
+      "zone": "title_block",
+      "bbox": {
+        "x": 168.5,
+        "y": 175.9,
+        "w": 9.7,
+        "h": 165.4
+      }
+    },
+    {
+      "id": "vt-16",
+      "source": "vector",
+      "str": "SIST. DE BUSCA PERSONAS BLOQUE BI AI",
+      "angleDeg": 90,
+      "isVertical": true,
+      "zone": "title_block",
+      "bbox": {
+        "x": 311.7,
+        "y": 176.3,
+        "w": 9.7,
+        "h": 165
+      }
+    },
+    {
+      "id": "vt-17",
+      "source": "vector",
+      "str": "ILUMINACION MURO CENTRAL DERECHO",
+      "angleDeg": 90,
+      "isVertical": true,
+      "zone": "title_block",
+      "bbox": {
+        "x": 122.4,
+        "y": 180.3,
+        "w": 9.7,
+        "h": 160.9
+      }
+    },
+    {
+      "id": "vt-18",
+      "source": "vector",
+      "str": "ILUM. GALERIAS de INSP. E GALERIA NO",
+      "angleDeg": 90,
+      "isVertical": true,
+      "zone": "title_block",
+      "bbox": {
+        "x": 418.4,
+        "y": 184.8,
+        "w": 9.7,
+        "h": 156.5
+      }
+    },
+    {
+      "id": "vt-19",
+      "source": "vector",
+      "str": "460-220V/127V",
+      "angleDeg": 0,
+      "isVertical": false,
+      "zone": "title_block",
+      "bbox": {
+        "x": 333.8,
+        "y": 187.3,
+        "w": 69.4,
+        "h": 12
+      }
+    },
+    {
+      "id": "vt-20",
+      "source": "vector",
+      "str": "TRAMPOLIM CALHAS DIR. E CENTRAL,",
+      "angleDeg": 90,
+      "isVertical": true,
+      "zone": "title_block",
+      "bbox": {
+        "x": 408.8,
+        "y": 191.9,
+        "w": 9.7,
+        "h": 149.4
+      }
+    },
+    {
+      "id": "vt-21",
+      "source": "vector",
+      "str": "50Hz",
+      "angleDeg": 0,
+      "isVertical": false,
+      "zone": "title_block",
+      "bbox": {
+        "x": 333.8,
+        "y": 199.3,
+        "w": 23.3,
+        "h": 12
+      }
+    },
+    {
+      "id": "vt-22",
+      "source": "vector",
+      "str": "ESGOTAMENTO CALHA TRAMPOLIM",
+      "angleDeg": 90,
+      "isVertical": true,
+      "zone": "title_block",
+      "bbox": {
+        "x": 132,
+        "y": 200.3,
+        "w": 9.7,
+        "h": 141
+      }
+    },
+    {
+      "id": "vt-23",
+      "source": "vector",
+      "str": "ESGOTAMENTO CALHA TRAMPOLIM",
+      "angleDeg": 90,
+      "isVertical": true,
+      "zone": "title_block",
+      "bbox": {
+        "x": 178.1,
+        "y": 200.3,
+        "w": 9.7,
+        "h": 141
+      }
+    },
+    {
+      "id": "vt-24",
+      "source": "vector",
+      "str": "ILUM. GALERIA DE DRENAJE No 1",
+      "angleDeg": 90,
+      "isVertical": true,
+      "zone": "title_block",
+      "bbox": {
+        "x": 450,
+        "y": 211,
+        "w": 9.7,
+        "h": 130.2
+      }
+    },
+    {
+      "id": "vt-25",
+      "source": "vector",
+      "str": "ILUM. GALERIA DE DRENAJE No 2",
+      "angleDeg": 90,
+      "isVertical": true,
+      "zone": "title_block",
+      "bbox": {
+        "x": 496.1,
+        "y": 211,
+        "w": 9.7,
+        "h": 130.2
+      }
+    },
+    {
+      "id": "vt-26",
+      "source": "vector",
+      "str": "ILUM. POÇO ACESSO GALERIA A",
+      "angleDeg": 90,
+      "isVertical": true,
+      "zone": "title_block",
+      "bbox": {
+        "x": 357.9,
+        "y": 214.1,
+        "w": 9.7,
+        "h": 127.2
+      }
+    },
+    {
+      "id": "vt-27",
+      "source": "vector",
+      "str": "UAR 03 (SISTEMA ADAS)",
+      "angleDeg": 90,
+      "isVertical": true,
+      "zone": "title_block",
+      "bbox": {
+        "x": 399.2,
+        "y": 246.6,
+        "w": 9.7,
+        "h": 94.7
+      }
+    },
+    {
+      "id": "vt-28",
+      "source": "vector",
+      "str": "ILUM. TÚNEL - QL A",
+      "angleDeg": 90,
+      "isVertical": true,
+      "zone": "title_block",
+      "bbox": {
+        "x": 265.6,
+        "y": 266.2,
+        "w": 9.7,
+        "h": 75.1
+      }
+    },
+    {
+      "id": "vt-29",
+      "source": "vector",
+      "str": "CONTROLE (42.E)",
+      "angleDeg": 90,
+      "isVertical": true,
+      "zone": "title_block",
+      "bbox": {
+        "x": 81.2,
+        "y": 272.8,
+        "w": 9.7,
+        "h": 68.4
+      }
+    },
+    {
+      "id": "vt-30",
+      "source": "vector",
+      "str": "52.C",
+      "angleDeg": -90,
+      "isVertical": true,
+      "zone": "title_block",
+      "bbox": {
+        "x": 74.9,
+        "y": 281,
+        "w": 9.7,
+        "h": 17
+      }
+    },
+    {
+      "id": "vt-31",
+      "source": "vector",
+      "str": "42E.I.2",
+      "angleDeg": 90,
+      "isVertical": true,
+      "zone": "title_block",
+      "bbox": {
+        "x": 124.7,
+        "y": 281.1,
+        "w": 7.2,
+        "h": 19.1
+      }
+    },
+    {
+      "id": "vt-32",
+      "source": "vector",
+      "str": "42E.I.2",
+      "angleDeg": 90,
+      "isVertical": true,
+      "zone": "title_block",
+      "bbox": {
+        "x": 170.9,
+        "y": 281.1,
+        "w": 7.2,
+        "h": 19.1
+      }
+    },
+    {
+      "id": "vt-33",
+      "source": "vector",
+      "str": "52.I.1",
+      "angleDeg": -90,
+      "isVertical": true,
+      "zone": "title_block",
+      "bbox": {
+        "x": 121,
+        "y": 282.6,
+        "w": 9.7,
+        "h": 20.1
+      }
+    },
+    {
+      "id": "vt-34",
+      "source": "vector",
+      "str": "52.I.2",
+      "angleDeg": -90,
+      "isVertical": true,
+      "zone": "title_block",
+      "bbox": {
+        "x": 167.1,
+        "y": 282.6,
+        "w": 9.7,
+        "h": 20.1
+      }
+    },
+    {
+      "id": "vt-35",
+      "source": "vector",
+      "str": "52.I.3",
+      "angleDeg": -90,
+      "isVertical": true,
+      "zone": "title_block",
+      "bbox": {
+        "x": 213.3,
+        "y": 282.6,
+        "w": 9.7,
+        "h": 20.1
+      }
+    },
+    {
+      "id": "vt-36",
+      "source": "vector",
+      "str": "52.I.4",
+      "angleDeg": -90,
+      "isVertical": true,
+      "zone": "title_block",
+      "bbox": {
+        "x": 259.4,
+        "y": 282.6,
+        "w": 9.7,
+        "h": 20.1
+      }
+    },
+    {
+      "id": "vt-37",
+      "source": "vector",
+      "str": "52.I.5",
+      "angleDeg": -90,
+      "isVertical": true,
+      "zone": "title_block",
+      "bbox": {
+        "x": 305.4,
+        "y": 282.6,
+        "w": 9.7,
+        "h": 20.1
+      }
+    },
+    {
+      "id": "vt-38",
+      "source": "vector",
+      "str": "52.I.6",
+      "angleDeg": -90,
+      "isVertical": true,
+      "zone": "title_block",
+      "bbox": {
+        "x": 351.5,
+        "y": 282.6,
+        "w": 9.7,
+        "h": 20.1
+      }
+    },
+    {
+      "id": "vt-39",
+      "source": "vector",
+      "str": "52.I.7",
+      "angleDeg": -90,
+      "isVertical": true,
+      "zone": "title_block",
+      "bbox": {
+        "x": 397.7,
+        "y": 282.6,
+        "w": 9.7,
+        "h": 20.1
+      }
+    },
+    {
+      "id": "vt-40",
+      "source": "vector",
+      "str": "52.I.8",
+      "angleDeg": -90,
+      "isVertical": true,
+      "zone": "title_block",
+      "bbox": {
+        "x": 443.8,
+        "y": 282.6,
+        "w": 9.7,
+        "h": 20.1
+      }
+    },
+    {
+      "id": "vt-41",
+      "source": "vector",
+      "str": "52.I.9",
+      "angleDeg": -90,
+      "isVertical": true,
+      "zone": "title_block",
+      "bbox": {
+        "x": 489.9,
+        "y": 282.6,
+        "w": 9.7,
+        "h": 20.1
+      }
+    },
+    {
+      "id": "vt-42",
+      "source": "vector",
+      "str": "DESENHO REFERÊNCIA",
+      "angleDeg": 0,
+      "isVertical": false,
+      "zone": "title_block",
+      "bbox": {
+        "x": 581.9,
+        "y": 414.5,
+        "w": 46.7,
+        "h": 4.8
+      }
+    },
+    {
+      "id": "vt-43",
+      "source": "vector",
+      "str": "RESP. EMISSÃO/REVISÃO",
+      "angleDeg": 0,
+      "isVertical": false,
+      "zone": "title_block",
+      "bbox": {
+        "x": 695.5,
+        "y": 414.5,
+        "w": 50.2,
+        "h": 4.8
+      }
+    },
+    {
+      "id": "vt-44",
+      "source": "vector",
+      "str": "6058-DC-05003-P",
+      "angleDeg": 0,
+      "isVertical": false,
+      "zone": "title_block",
+      "bbox": {
+        "x": 601.3,
+        "y": 418.1,
+        "w": 65,
+        "h": 9.7
+      }
+    },
+    {
+      "id": "vt-45",
+      "source": "vector",
+      "str": "Pre Operación",
+      "angleDeg": 0,
+      "isVertical": false,
+      "zone": "title_block",
+      "bbox": {
+        "x": 722.3,
+        "y": 418.1,
+        "w": 54.6,
+        "h": 9.7
+      }
+    },
+    {
+      "id": "vt-46",
+      "source": "vector",
+      "str": "RESP. APROVAÇÃO",
+      "angleDeg": 0,
+      "isVertical": false,
+      "zone": "title_block",
+      "bbox": {
+        "x": 581.9,
+        "y": 434.3,
+        "w": 38.4,
+        "h": 4.8
+      }
+    },
+    {
+      "id": "vt-47",
+      "source": "vector",
+      "str": "DATA",
+      "angleDeg": 0,
+      "isVertical": false,
+      "zone": "title_block",
+      "bbox": {
+        "x": 698.3,
+        "y": 434.3,
+        "w": 10.7,
+        "h": 4.8
+      }
+    },
+    {
+      "id": "vt-48",
+      "source": "vector",
+      "str": "24/07/2009",
+      "angleDeg": 0,
+      "isVertical": false,
+      "zone": "title_block",
+      "bbox": {
+        "x": 729.5,
+        "y": 437.9,
+        "w": 40.1,
+        "h": 9.7
+      }
+    },
+    {
+      "id": "vt-49",
+      "source": "vector",
+      "str": "ITAIPU",
+      "angleDeg": 0,
+      "isVertical": false,
+      "zone": "title_block",
+      "bbox": {
+        "x": 689.6,
+        "y": 457.6,
+        "w": 32.8,
+        "h": 12
+      }
+    },
+    {
+      "id": "vt-50",
+      "source": "vector",
+      "str": "BRASIL",
+      "angleDeg": 0,
+      "isVertical": false,
+      "zone": "title_block",
+      "bbox": {
+        "x": 598.1,
+        "y": 462,
+        "w": 29.8,
+        "h": 9.7
+      }
+    },
+    {
+      "id": "vt-51",
+      "source": "vector",
+      "str": "PARAGUAY",
+      "angleDeg": 0,
+      "isVertical": false,
+      "zone": "title_block",
+      "bbox": {
+        "x": 752.3,
+        "y": 462,
+        "w": 45.8,
+        "h": 9.7
+      }
+    },
+    {
+      "id": "vt-52",
+      "source": "vector",
+      "str": "BINACIONAL",
+      "angleDeg": 0,
+      "isVertical": false,
+      "zone": "title_block",
+      "bbox": {
+        "x": 689.4,
+        "y": 469.2,
+        "w": 33.3,
+        "h": 6.6
+      }
+    },
+    {
+      "id": "vt-53",
+      "source": "vector",
+      "str": "VERTEDERO",
+      "angleDeg": 0,
+      "isVertical": false,
+      "zone": "title_block",
+      "bbox": {
+        "x": 653.5,
+        "y": 480.5,
+        "w": 74.7,
+        "h": 14.4
+      }
+    },
+    {
+      "id": "vt-54",
+      "source": "vector",
+      "str": "CL.13",
+      "angleDeg": 0,
+      "isVertical": false,
+      "zone": "title_block",
+      "bbox": {
+        "x": 674.5,
+        "y": 494.5,
+        "w": 32.7,
+        "h": 14.4
+      }
+    },
+    {
+      "id": "vt-55",
+      "source": "vector",
+      "str": "ELEV. 222,00 - BL A1",
+      "angleDeg": 0,
+      "isVertical": false,
+      "zone": "title_block",
+      "bbox": {
+        "x": 630.8,
+        "y": 508.9,
+        "w": 120.1,
+        "h": 14.4
+      }
+    },
+    {
+      "id": "vt-56",
+      "source": "vector",
+      "str": "DIAGRAMA SIMPLIFICADO",
+      "angleDeg": 0,
+      "isVertical": false,
+      "zone": "title_block",
+      "bbox": {
+        "x": 639.1,
+        "y": 527.2,
+        "w": 103.6,
+        "h": 9.7
+      }
+    },
+    {
+      "id": "vt-57",
+      "source": "vector",
+      "str": "OP.DT",
+      "angleDeg": 0,
+      "isVertical": false,
+      "zone": "title_block",
+      "bbox": {
+        "x": 583.6,
+        "y": 542.3,
+        "w": 24.5,
+        "h": 9.7
+      }
+    },
+    {
+      "id": "vt-58",
+      "source": "vector",
+      "str": "6051-DU-18141-P",
+      "angleDeg": 0,
+      "isVertical": false,
+      "zone": "title_block",
+      "bbox": {
+        "x": 651,
+        "y": 545.8,
+        "w": 81.1,
+        "h": 12
+      }
+    },
+    {
+      "id": "vt-59",
+      "source": "vector",
+      "str": "R2",
+      "angleDeg": 0,
+      "isVertical": false,
+      "zone": "title_block",
+      "bbox": {
+        "x": 782.8,
+        "y": 547.1,
+        "w": 10.2,
+        "h": 9.7
+      }
+    },
+    {
+      "id": "vt-60",
+      "source": "vector",
+      "str": "OPU.DT",
+      "angleDeg": 0,
+      "isVertical": false,
+      "zone": "title_block",
+      "bbox": {
+        "x": 580.7,
+        "y": 551.9,
+        "w": 30.2,
+        "h": 9.7
+      }
+    }
+  ]
+}

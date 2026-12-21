@@ -1,0 +1,63 @@
+{
+  "meta": {
+    "title": "5103-DU-18379-P     (Quadro CJ.01 - EL. 144,00 BL.F5-6 - Diagrama Simplificado - BP - ANEXO)",
+    "originalName": "5103-DU-18379-P     (Quadro CJ.01 - EL. 144,00 BL.F5-6 - Diagrama Simplificado - BP - ANEXO).pdf",
+    "projectNumber": "ERO",
+    "date": "12/04/2004",
+    "diagramType": "single-line",
+    "updatedAt": "2026-12-20T19:25:41.742Z",
+    "pageSize": {
+      "width": 595,
+      "height": 842
+    }
+  },
+  "nodes": [
+    {
+      "id": "n-7e26396b",
+      "kind": "load",
+      "tag": "CARGA",
+      "label": "CARGA",
+      "extraInfo": "",
+      "parentId": null,
+      "bbox": {
+        "x": 332.28,
+        "y": 148.92,
+        "w": 35.8,
+        "h": 9.96
+      },
+      "source": "vector"
+    },
+    {
+      "id": "n-e0c54b2a",
+      "kind": "source",
+      "tag": "TRAFO TR.01 EL. 144,00 (",
+      "label": "TRAFO TR.01 EL. 144,00 (COMANDO Y CONTROL DEL CJ.01)",
+      "extraInfo": "",
+      "parentId": null,
+      "bbox": {
+        "x": 153.12,
+        "y": 267.48,
+        "w": 374.15,
+        "h": 12.96
+      },
+      "source": "vector"
+    }
+  ],
+  "edges": [],
+  "hierarchy": [
+    {
+      "id": "n-7e26396b",
+      "tag": "CARGA",
+      "label": "CARGA",
+      "kind": "load",
+      "children": []
+    },
+    {
+      "id": "n-e0c54b2a",
+      "tag": "TRAFO TR.01 EL. 144,00 (",
+      "label": "TRAFO TR.01 EL. 144,00 (COMANDO Y CONTROL DEL CJ.01)",
+      "kind": "source",
+      "children": []
+    }
+  ]
+}

@@ -1,0 +1,1242 @@
+{
+  "meta": {
+    "title": "5103-DU-18380-P     (Quadro CJ.02 - EL. 144,00 BL.F29-30 - Diagrama Simplifiado - BP)",
+    "originalName": "5103-DU-18380-P     (Quadro CJ.02 - EL. 144,00 BL.F29-30 - Diagrama Simplifiado - BP).pdf",
+    "projectNumber": "5103-DU-18380-P",
+    "date": "",
+    "sealNotes": "DESENHO REFERÊNCIA-84008-P | RESP.EMISSÃO/REVISÃO | 6135-DF | Pre Operación | RESP.APROVAÇÃO | DATA | 24/0 6/20 22 | ITAIPU | BRASIL | PARAGUAY | BINACIONAL | PRESA PRINCIPAL | QUADRO CJ.02 | ELEV.144,00 BL.F29/30 | DIAGRAMA SIMPLIFICADO | R 3 | OP.DT | 5103-DU-18380-P | FL.01/ | OPU.DT | 02",
+    "diagramType": "single-line",
+    "updatedAt": "2026-12-21T01:28:19.179Z",
+    "pageSize": {
+      "width": 843,
+      "height": 596.25
+    }
+  },
+  "zones": [
+    {
+      "id": "zone-margin",
+      "kind": "diagram",
+      "x": 35.3,
+      "y": 70.5,
+      "w": 772.5,
+      "h": 496.5,
+      "source": "outer-scan"
+    },
+    {
+      "id": "zone-seal",
+      "kind": "seal",
+      "x": 545.1499999999999,
+      "y": 408.12,
+      "w": 262.65000000000003,
+      "h": 158.88
+    }
+  ],
+  "nodes": [
+    {
+      "id": "bus-1",
+      "kind": "bus",
+      "tag": "BARRA-1",
+      "label": "Barramento (21 ramais)",
+      "extraInfo": "",
+      "zone": "diagram",
+      "angleDeg": 0,
+      "parentId": null,
+      "bbox": {
+        "x": 49.5,
+        "y": 189,
+        "w": 241.5,
+        "h": 12
+      },
+      "source": "geometry"
+    },
+    {
+      "id": "bus-2",
+      "kind": "bus",
+      "tag": "BARRA-2",
+      "label": "Barramento (37 ramais)",
+      "extraInfo": "",
+      "zone": "diagram",
+      "angleDeg": 0,
+      "parentId": null,
+      "bbox": {
+        "x": 345.8,
+        "y": 189.8,
+        "w": 452.99999999999994,
+        "h": 12
+      },
+      "source": "geometry"
+    },
+    {
+      "id": "n-a483fc99",
+      "kind": "text",
+      "tag": "220 Vca",
+      "label": "220 Vca",
+      "extraInfo": "",
+      "zone": "diagram",
+      "angleDeg": 0,
+      "parentId": null,
+      "bbox": {
+        "x": 480.2,
+        "y": 73.6,
+        "w": 44.7,
+        "h": 14.4
+      },
+      "source": "vector"
+    },
+    {
+      "id": "n-29c0e698",
+      "kind": "text",
+      "tag": "QL 8.3 DISY.52.11 (RESIST.DE CAL",
+      "label": "QL 8.3 DISY.52.11 (RESIST.DE CALENTAMIENTO)",
+      "extraInfo": "",
+      "zone": "diagram",
+      "angleDeg": 0,
+      "parentId": null,
+      "bbox": {
+        "x": 480.2,
+        "y": 88,
+        "w": 290.1,
+        "h": 14.4
+      },
+      "source": "vector"
+    },
+    {
+      "id": "n-bdd0c412",
+      "kind": "source",
+      "tag": "QT.05",
+      "label": "QT.05",
+      "extraInfo": "",
+      "zone": "diagram",
+      "angleDeg": 0,
+      "parentId": null,
+      "bbox": {
+        "x": 159.2,
+        "y": 103.5,
+        "w": 22.2,
+        "h": 9.6
+      },
+      "source": "vector"
+    },
+    {
+      "id": "n-f8c62860",
+      "kind": "text",
+      "tag": "52.16",
+      "label": "52.16",
+      "extraInfo": "",
+      "zone": "diagram",
+      "angleDeg": 0,
+      "parentId": null,
+      "bbox": {
+        "x": 160.3,
+        "y": 113.1,
+        "w": 20,
+        "h": 9.6
+      },
+      "source": "vector"
+    },
+    {
+      "id": "n-56b81ec7",
+      "kind": "breaker",
+      "tag": "52.A",
+      "label": "52.A",
+      "extraInfo": "",
+      "zone": "diagram",
+      "angleDeg": 0,
+      "parentId": "bus-1",
+      "bbox": {
+        "x": 183.9,
+        "y": 155.6,
+        "w": 14.9,
+        "h": 19.2
+      },
+      "source": "vector"
+    },
+    {
+      "id": "n-744cafb0",
+      "kind": "breaker",
+      "tag": "52.2",
+      "label": "52.2",
+      "extraInfo": "",
+      "zone": "diagram",
+      "angleDeg": 0,
+      "parentId": "bus-1",
+      "bbox": {
+        "x": 152.7,
+        "y": 214.9,
+        "w": 17.1,
+        "h": 9.6
+      },
+      "source": "vector"
+    },
+    {
+      "id": "n-8f6add5a",
+      "kind": "breaker",
+      "tag": "52.3",
+      "label": "52.3",
+      "extraInfo": "",
+      "zone": "diagram",
+      "angleDeg": 0,
+      "parentId": "bus-1",
+      "bbox": {
+        "x": 195.2,
+        "y": 214.9,
+        "w": 17.1,
+        "h": 9.6
+      },
+      "source": "vector"
+    },
+    {
+      "id": "n-45f55167",
+      "kind": "breaker",
+      "tag": "52.4",
+      "label": "52.4",
+      "extraInfo": "",
+      "zone": "diagram",
+      "angleDeg": 0,
+      "parentId": "bus-1",
+      "bbox": {
+        "x": 237.7,
+        "y": 214.9,
+        "w": 17.1,
+        "h": 9.6
+      },
+      "source": "vector"
+    },
+    {
+      "id": "n-e7eace50",
+      "kind": "breaker",
+      "tag": "52.6",
+      "label": "52.6",
+      "extraInfo": "",
+      "zone": "diagram",
+      "angleDeg": 0,
+      "parentId": "bus-2",
+      "bbox": {
+        "x": 396.9,
+        "y": 215.7,
+        "w": 17.1,
+        "h": 9.6
+      },
+      "source": "vector"
+    },
+    {
+      "id": "n-b6168fdb",
+      "kind": "breaker",
+      "tag": "52.7",
+      "label": "52.7",
+      "extraInfo": "",
+      "zone": "diagram",
+      "angleDeg": 0,
+      "parentId": "bus-2",
+      "bbox": {
+        "x": 434.3,
+        "y": 215.7,
+        "w": 15.6,
+        "h": 9.6
+      },
+      "source": "vector"
+    },
+    {
+      "id": "n-9f533cea",
+      "kind": "breaker",
+      "tag": "52.8",
+      "label": "52.8",
+      "extraInfo": "",
+      "zone": "diagram",
+      "angleDeg": 0,
+      "parentId": "bus-2",
+      "bbox": {
+        "x": 471.7,
+        "y": 215.7,
+        "w": 17.1,
+        "h": 9.6
+      },
+      "source": "vector"
+    },
+    {
+      "id": "n-ed31a911",
+      "kind": "breaker",
+      "tag": "52.9",
+      "label": "52.9",
+      "extraInfo": "",
+      "zone": "diagram",
+      "angleDeg": 0,
+      "parentId": "bus-2",
+      "bbox": {
+        "x": 507.1,
+        "y": 215.7,
+        "w": 15.6,
+        "h": 9.6
+      },
+      "source": "vector"
+    },
+    {
+      "id": "n-4d2607a4",
+      "kind": "breaker",
+      "tag": "52.C",
+      "label": "52.C",
+      "extraInfo": "",
+      "zone": "diagram",
+      "angleDeg": 0,
+      "parentId": "bus-1",
+      "bbox": {
+        "x": 73.3,
+        "y": 216.3,
+        "w": 17.1,
+        "h": 9.6
+      },
+      "source": "vector"
+    },
+    {
+      "id": "n-96b356c0",
+      "kind": "breaker",
+      "tag": "52.1",
+      "label": "52.1",
+      "extraInfo": "",
+      "zone": "diagram",
+      "angleDeg": 0,
+      "parentId": "bus-1",
+      "bbox": {
+        "x": 115,
+        "y": 216.3,
+        "w": 17.1,
+        "h": 9.6
+      },
+      "source": "vector"
+    },
+    {
+      "id": "n-dd069fba",
+      "kind": "breaker",
+      "tag": "52.5",
+      "label": "52.5",
+      "extraInfo": "",
+      "zone": "diagram",
+      "angleDeg": 0,
+      "parentId": "bus-1",
+      "bbox": {
+        "x": 285.2,
+        "y": 216.3,
+        "w": 17.1,
+        "h": 9.6
+      },
+      "source": "vector"
+    },
+    {
+      "id": "n-848b7721",
+      "kind": "breaker",
+      "tag": "52.15",
+      "label": "52.15",
+      "extraInfo": "",
+      "zone": "diagram",
+      "angleDeg": 0,
+      "parentId": "bus-2",
+      "bbox": {
+        "x": 721.9,
+        "y": 216.8,
+        "w": 15,
+        "h": 7.2
+      },
+      "source": "vector"
+    },
+    {
+      "id": "n-b96737c3",
+      "kind": "breaker",
+      "tag": "52.16",
+      "label": "52.16",
+      "extraInfo": "",
+      "zone": "diagram",
+      "angleDeg": 0,
+      "parentId": "bus-2",
+      "bbox": {
+        "x": 757.1,
+        "y": 216.8,
+        "w": 15,
+        "h": 7.2
+      },
+      "source": "vector"
+    },
+    {
+      "id": "n-7167c876",
+      "kind": "breaker",
+      "tag": "52.17",
+      "label": "52.17",
+      "extraInfo": "",
+      "zone": "diagram",
+      "angleDeg": 0,
+      "parentId": "bus-2",
+      "bbox": {
+        "x": 790.6,
+        "y": 216.8,
+        "w": 15,
+        "h": 7.2
+      },
+      "source": "vector"
+    },
+    {
+      "id": "n-c71c37d4",
+      "kind": "breaker",
+      "tag": "52.10",
+      "label": "52.10",
+      "extraInfo": "",
+      "zone": "diagram",
+      "angleDeg": 0,
+      "parentId": "bus-2",
+      "bbox": {
+        "x": 542.8,
+        "y": 217.1,
+        "w": 15,
+        "h": 7.2
+      },
+      "source": "vector"
+    },
+    {
+      "id": "n-bc6bcf85",
+      "kind": "breaker",
+      "tag": "52.11",
+      "label": "52.11",
+      "extraInfo": "",
+      "zone": "diagram",
+      "angleDeg": 0,
+      "parentId": "bus-2",
+      "bbox": {
+        "x": 578.2,
+        "y": 217.1,
+        "w": 15,
+        "h": 7.2
+      },
+      "source": "vector"
+    },
+    {
+      "id": "n-123d9fdc",
+      "kind": "breaker",
+      "tag": "52.12",
+      "label": "52.12",
+      "extraInfo": "",
+      "zone": "diagram",
+      "angleDeg": 0,
+      "parentId": "bus-2",
+      "bbox": {
+        "x": 613.7,
+        "y": 217.1,
+        "w": 15,
+        "h": 7.2
+      },
+      "source": "vector"
+    },
+    {
+      "id": "n-b30b0a63",
+      "kind": "breaker",
+      "tag": "52.13",
+      "label": "52.13",
+      "extraInfo": "",
+      "zone": "diagram",
+      "angleDeg": 0,
+      "parentId": "bus-2",
+      "bbox": {
+        "x": 649.1,
+        "y": 217.1,
+        "w": 15,
+        "h": 7.2
+      },
+      "source": "vector"
+    },
+    {
+      "id": "n-30b2124f",
+      "kind": "breaker",
+      "tag": "52.14",
+      "label": "52.14",
+      "extraInfo": "",
+      "zone": "diagram",
+      "angleDeg": 0,
+      "parentId": "bus-2",
+      "bbox": {
+        "x": 684.5,
+        "y": 217.1,
+        "w": 15.1,
+        "h": 7.2
+      },
+      "source": "vector"
+    },
+    {
+      "id": "n-780539ef",
+      "kind": "source",
+      "tag": "TR.01",
+      "label": "TR.01",
+      "extraInfo": "",
+      "zone": "diagram",
+      "angleDeg": 0,
+      "parentId": null,
+      "bbox": {
+        "x": 299.5,
+        "y": 257.2,
+        "w": 21.8,
+        "h": 9.6
+      },
+      "source": "vector"
+    },
+    {
+      "id": "n-d5b5f8ae",
+      "kind": "text",
+      "tag": "460/220 V",
+      "label": "460/220 V",
+      "extraInfo": "",
+      "zone": "diagram",
+      "angleDeg": 0,
+      "parentId": null,
+      "bbox": {
+        "x": 299.5,
+        "y": 266.8,
+        "w": 35,
+        "h": 9.6
+      },
+      "source": "vector"
+    },
+    {
+      "id": "n-4773f179",
+      "kind": "text",
+      "tag": "60 Hz",
+      "label": "60 Hz",
+      "extraInfo": "",
+      "zone": "diagram",
+      "angleDeg": 0,
+      "parentId": null,
+      "bbox": {
+        "x": 299.5,
+        "y": 276.4,
+        "w": 18.7,
+        "h": 9.6
+      },
+      "source": "vector"
+    },
+    {
+      "id": "n-5db14448",
+      "kind": "text",
+      "tag": "RESERVA",
+      "label": "RESERVA",
+      "extraInfo": "",
+      "zone": "diagram",
+      "angleDeg": -90,
+      "parentId": null,
+      "bbox": {
+        "x": 144,
+        "y": 316.1,
+        "w": 9.6,
+        "h": 38.2
+      },
+      "source": "vector"
+    },
+    {
+      "id": "n-07c96919",
+      "kind": "text",
+      "tag": "RESERVA",
+      "label": "RESERVA",
+      "extraInfo": "",
+      "zone": "diagram",
+      "angleDeg": -90,
+      "parentId": null,
+      "bbox": {
+        "x": 387.8,
+        "y": 316.5,
+        "w": 9.6,
+        "h": 38.2
+      },
+      "source": "vector"
+    },
+    {
+      "id": "n-f921da9d",
+      "kind": "text",
+      "tag": "CSV-42 (VVT-H13-6)",
+      "label": "CSV-42 (VVT-H13-6)",
+      "extraInfo": "",
+      "zone": "diagram",
+      "angleDeg": -90,
+      "parentId": null,
+      "bbox": {
+        "x": 186,
+        "y": 352.4,
+        "w": 9.6,
+        "h": 75.6
+      },
+      "source": "vector"
+    },
+    {
+      "id": "n-6b48813c",
+      "kind": "text",
+      "tag": "CSV-5 (VVT-F32-05)",
+      "label": "CSV-5 (VVT-F32-05)",
+      "extraInfo": "",
+      "zone": "diagram",
+      "angleDeg": -90,
+      "parentId": null,
+      "bbox": {
+        "x": 425.2,
+        "y": 352.9,
+        "w": 9.6,
+        "h": 74.7
+      },
+      "source": "vector"
+    },
+    {
+      "id": "n-6d25dab7",
+      "kind": "text",
+      "tag": "CSV-09 (VVT-F22-9)",
+      "label": "CSV-09 (VVT-F22-9)",
+      "extraInfo": "",
+      "zone": "diagram",
+      "angleDeg": -90,
+      "parentId": null,
+      "bbox": {
+        "x": 462.6,
+        "y": 352.9,
+        "w": 9.6,
+        "h": 74.7
+      },
+      "source": "vector"
+    },
+    {
+      "id": "n-85eab1eb",
+      "kind": "text",
+      "tag": "CSV-43 (VVT-H10-5)",
+      "label": "CSV-43 (VVT-H10-5)",
+      "extraInfo": "",
+      "zone": "diagram",
+      "angleDeg": -90,
+      "parentId": null,
+      "bbox": {
+        "x": 228,
+        "y": 353.1,
+        "w": 9.6,
+        "h": 75.6
+      },
+      "source": "vector"
+    },
+    {
+      "id": "n-b443b80c",
+      "kind": "text",
+      "tag": "CSV-40 (VVT-H04-2)",
+      "label": "CSV-40 (VVT-H04-2)",
+      "extraInfo": "",
+      "zone": "diagram",
+      "angleDeg": -90,
+      "parentId": null,
+      "bbox": {
+        "x": 712.6,
+        "y": 353.5,
+        "w": 9.6,
+        "h": 75.6
+      },
+      "source": "vector"
+    },
+    {
+      "id": "n-bdea56b3",
+      "kind": "text",
+      "tag": "CSV-41 (VVT-H07-3)",
+      "label": "CSV-41 (VVT-H07-3)",
+      "extraInfo": "",
+      "zone": "diagram",
+      "angleDeg": -90,
+      "parentId": null,
+      "bbox": {
+        "x": 747.8,
+        "y": 353.5,
+        "w": 9.6,
+        "h": 75.6
+      },
+      "source": "vector"
+    },
+    {
+      "id": "n-106d2459",
+      "kind": "text",
+      "tag": "CSV-40 (VVT-H04-1)",
+      "label": "CSV-40 (VVT-H04-1)",
+      "extraInfo": "",
+      "zone": "diagram",
+      "angleDeg": -90,
+      "parentId": null,
+      "bbox": {
+        "x": 675.2,
+        "y": 353.8,
+        "w": 9.6,
+        "h": 75.6
+      },
+      "source": "vector"
+    },
+    {
+      "id": "n-ebf7915b",
+      "kind": "text",
+      "tag": "CSV-11 (VVT-F26-11)",
+      "label": "CSV-11 (VVT-F26-11)",
+      "extraInfo": "",
+      "zone": "diagram",
+      "angleDeg": -90,
+      "parentId": null,
+      "bbox": {
+        "x": 105.2,
+        "y": 356.9,
+        "w": 9.6,
+        "h": 79.1
+      },
+      "source": "vector"
+    },
+    {
+      "id": "n-ed1b179f",
+      "kind": "text",
+      "tag": "CSV-10 (VVT-F24-10)",
+      "label": "CSV-10 (VVT-F24-10)",
+      "extraInfo": "",
+      "zone": "diagram",
+      "angleDeg": -90,
+      "parentId": null,
+      "bbox": {
+        "x": 498.1,
+        "y": 357.4,
+        "w": 9.6,
+        "h": 79.1
+      },
+      "source": "vector"
+    },
+    {
+      "id": "n-904bfd52",
+      "kind": "text",
+      "tag": "CSV-21 (VVT-F34-21)",
+      "label": "CSV-21 (VVT-F34-21)",
+      "extraInfo": "",
+      "zone": "diagram",
+      "angleDeg": -90,
+      "parentId": null,
+      "bbox": {
+        "x": 533.5,
+        "y": 357.4,
+        "w": 9.6,
+        "h": 79.1
+      },
+      "source": "vector"
+    },
+    {
+      "id": "n-04bb994a",
+      "kind": "text",
+      "tag": "CSV-22 (VVT-F34-22)",
+      "label": "CSV-22 (VVT-F34-22)",
+      "extraInfo": "",
+      "zone": "diagram",
+      "angleDeg": -90,
+      "parentId": null,
+      "bbox": {
+        "x": 568.9,
+        "y": 357.4,
+        "w": 9.6,
+        "h": 79.1
+      },
+      "source": "vector"
+    },
+    {
+      "id": "n-356944ba",
+      "kind": "text",
+      "tag": "CSV-27 (VVT-F22-27)",
+      "label": "CSV-27 (VVT-F22-27)",
+      "extraInfo": "",
+      "zone": "diagram",
+      "angleDeg": -90,
+      "parentId": null,
+      "bbox": {
+        "x": 604.3,
+        "y": 357.4,
+        "w": 9.6,
+        "h": 79.1
+      },
+      "source": "vector"
+    },
+    {
+      "id": "n-2a46d1f0",
+      "kind": "text",
+      "tag": "CSV-28 (VVT-F24-28)",
+      "label": "CSV-28 (VVT-F24-28)",
+      "extraInfo": "",
+      "zone": "diagram",
+      "angleDeg": -90,
+      "parentId": null,
+      "bbox": {
+        "x": 639.8,
+        "y": 357.4,
+        "w": 9.6,
+        "h": 79.1
+      },
+      "source": "vector"
+    },
+    {
+      "id": "n-304b304d",
+      "kind": "load",
+      "tag": "CSV-41 (VVT-H07-04)",
+      "label": "CSV-41 (VVT-H07-04)",
+      "extraInfo": "",
+      "zone": "diagram",
+      "angleDeg": -90,
+      "parentId": "bus-2",
+      "bbox": {
+        "x": 781.2,
+        "y": 357.9,
+        "w": 9.6,
+        "h": 80
+      },
+      "source": "vector"
+    },
+    {
+      "id": "n-069687e2",
+      "kind": "text",
+      "tag": "COMANDO E CONTROLE",
+      "label": "COMANDO E CONTROLE",
+      "extraInfo": "",
+      "zone": "diagram",
+      "angleDeg": -90,
+      "parentId": null,
+      "bbox": {
+        "x": 62.7,
+        "y": 372.5,
+        "w": 9.6,
+        "h": 96
+      },
+      "source": "vector"
+    }
+  ],
+  "edges": [
+    {
+      "id": "e-bus-1-n-56b81ec7",
+      "fromNodeId": "bus-1",
+      "toNodeId": "n-56b81ec7",
+      "lineType": "power"
+    },
+    {
+      "id": "e-bus-1-n-744cafb0",
+      "fromNodeId": "bus-1",
+      "toNodeId": "n-744cafb0",
+      "lineType": "power"
+    },
+    {
+      "id": "e-bus-1-n-8f6add5a",
+      "fromNodeId": "bus-1",
+      "toNodeId": "n-8f6add5a",
+      "lineType": "power"
+    },
+    {
+      "id": "e-bus-1-n-45f55167",
+      "fromNodeId": "bus-1",
+      "toNodeId": "n-45f55167",
+      "lineType": "power"
+    },
+    {
+      "id": "e-bus-2-n-e7eace50",
+      "fromNodeId": "bus-2",
+      "toNodeId": "n-e7eace50",
+      "lineType": "power"
+    },
+    {
+      "id": "e-bus-2-n-b6168fdb",
+      "fromNodeId": "bus-2",
+      "toNodeId": "n-b6168fdb",
+      "lineType": "power"
+    },
+    {
+      "id": "e-bus-2-n-9f533cea",
+      "fromNodeId": "bus-2",
+      "toNodeId": "n-9f533cea",
+      "lineType": "power"
+    },
+    {
+      "id": "e-bus-2-n-ed31a911",
+      "fromNodeId": "bus-2",
+      "toNodeId": "n-ed31a911",
+      "lineType": "power"
+    },
+    {
+      "id": "e-bus-1-n-4d2607a4",
+      "fromNodeId": "bus-1",
+      "toNodeId": "n-4d2607a4",
+      "lineType": "power"
+    },
+    {
+      "id": "e-bus-1-n-96b356c0",
+      "fromNodeId": "bus-1",
+      "toNodeId": "n-96b356c0",
+      "lineType": "power"
+    },
+    {
+      "id": "e-bus-1-n-dd069fba",
+      "fromNodeId": "bus-1",
+      "toNodeId": "n-dd069fba",
+      "lineType": "power"
+    },
+    {
+      "id": "e-bus-2-n-848b7721",
+      "fromNodeId": "bus-2",
+      "toNodeId": "n-848b7721",
+      "lineType": "power"
+    },
+    {
+      "id": "e-bus-2-n-b96737c3",
+      "fromNodeId": "bus-2",
+      "toNodeId": "n-b96737c3",
+      "lineType": "power"
+    },
+    {
+      "id": "e-bus-2-n-7167c876",
+      "fromNodeId": "bus-2",
+      "toNodeId": "n-7167c876",
+      "lineType": "power"
+    },
+    {
+      "id": "e-bus-2-n-c71c37d4",
+      "fromNodeId": "bus-2",
+      "toNodeId": "n-c71c37d4",
+      "lineType": "power"
+    },
+    {
+      "id": "e-bus-2-n-bc6bcf85",
+      "fromNodeId": "bus-2",
+      "toNodeId": "n-bc6bcf85",
+      "lineType": "power"
+    },
+    {
+      "id": "e-bus-2-n-123d9fdc",
+      "fromNodeId": "bus-2",
+      "toNodeId": "n-123d9fdc",
+      "lineType": "power"
+    },
+    {
+      "id": "e-bus-2-n-b30b0a63",
+      "fromNodeId": "bus-2",
+      "toNodeId": "n-b30b0a63",
+      "lineType": "power"
+    },
+    {
+      "id": "e-bus-2-n-30b2124f",
+      "fromNodeId": "bus-2",
+      "toNodeId": "n-30b2124f",
+      "lineType": "power"
+    },
+    {
+      "id": "e-bus-2-n-304b304d",
+      "fromNodeId": "bus-2",
+      "toNodeId": "n-304b304d",
+      "lineType": "power"
+    }
+  ],
+  "hierarchy": [
+    {
+      "id": "bus-1",
+      "tag": "BARRA-1",
+      "label": "Barramento (21 ramais)",
+      "kind": "bus",
+      "children": [
+        {
+          "id": "n-56b81ec7",
+          "tag": "52.A",
+          "label": "52.A",
+          "kind": "breaker",
+          "children": []
+        },
+        {
+          "id": "n-744cafb0",
+          "tag": "52.2",
+          "label": "52.2",
+          "kind": "breaker",
+          "children": []
+        },
+        {
+          "id": "n-8f6add5a",
+          "tag": "52.3",
+          "label": "52.3",
+          "kind": "breaker",
+          "children": []
+        },
+        {
+          "id": "n-45f55167",
+          "tag": "52.4",
+          "label": "52.4",
+          "kind": "breaker",
+          "children": []
+        },
+        {
+          "id": "n-4d2607a4",
+          "tag": "52.C",
+          "label": "52.C",
+          "kind": "breaker",
+          "children": []
+        },
+        {
+          "id": "n-96b356c0",
+          "tag": "52.1",
+          "label": "52.1",
+          "kind": "breaker",
+          "children": []
+        },
+        {
+          "id": "n-dd069fba",
+          "tag": "52.5",
+          "label": "52.5",
+          "kind": "breaker",
+          "children": []
+        }
+      ]
+    },
+    {
+      "id": "bus-2",
+      "tag": "BARRA-2",
+      "label": "Barramento (37 ramais)",
+      "kind": "bus",
+      "children": [
+        {
+          "id": "n-e7eace50",
+          "tag": "52.6",
+          "label": "52.6",
+          "kind": "breaker",
+          "children": []
+        },
+        {
+          "id": "n-b6168fdb",
+          "tag": "52.7",
+          "label": "52.7",
+          "kind": "breaker",
+          "children": []
+        },
+        {
+          "id": "n-9f533cea",
+          "tag": "52.8",
+          "label": "52.8",
+          "kind": "breaker",
+          "children": []
+        },
+        {
+          "id": "n-ed31a911",
+          "tag": "52.9",
+          "label": "52.9",
+          "kind": "breaker",
+          "children": []
+        },
+        {
+          "id": "n-848b7721",
+          "tag": "52.15",
+          "label": "52.15",
+          "kind": "breaker",
+          "children": []
+        },
+        {
+          "id": "n-b96737c3",
+          "tag": "52.16",
+          "label": "52.16",
+          "kind": "breaker",
+          "children": []
+        },
+        {
+          "id": "n-7167c876",
+          "tag": "52.17",
+          "label": "52.17",
+          "kind": "breaker",
+          "children": []
+        },
+        {
+          "id": "n-c71c37d4",
+          "tag": "52.10",
+          "label": "52.10",
+          "kind": "breaker",
+          "children": []
+        },
+        {
+          "id": "n-bc6bcf85",
+          "tag": "52.11",
+          "label": "52.11",
+          "kind": "breaker",
+          "children": []
+        },
+        {
+          "id": "n-123d9fdc",
+          "tag": "52.12",
+          "label": "52.12",
+          "kind": "breaker",
+          "children": []
+        },
+        {
+          "id": "n-b30b0a63",
+          "tag": "52.13",
+          "label": "52.13",
+          "kind": "breaker",
+          "children": []
+        },
+        {
+          "id": "n-30b2124f",
+          "tag": "52.14",
+          "label": "52.14",
+          "kind": "breaker",
+          "children": []
+        },
+        {
+          "id": "n-304b304d",
+          "tag": "CSV-41 (VVT-H07-04)",
+          "label": "CSV-41 (VVT-H07-04)",
+          "kind": "load",
+          "children": []
+        }
+      ]
+    },
+    {
+      "id": "n-a483fc99",
+      "tag": "220 Vca",
+      "label": "220 Vca",
+      "kind": "text",
+      "children": []
+    },
+    {
+      "id": "n-29c0e698",
+      "tag": "QL 8.3 DISY.52.11 (RESIST.DE CAL",
+      "label": "QL 8.3 DISY.52.11 (RESIST.DE CALENTAMIENTO)",
+      "kind": "text",
+      "children": []
+    },
+    {
+      "id": "n-bdd0c412",
+      "tag": "QT.05",
+      "label": "QT.05",
+      "kind": "source",
+      "children": []
+    },
+    {
+      "id": "n-f8c62860",
+      "tag": "52.16",
+      "label": "52.16",
+      "kind": "text",
+      "children": []
+    },
+    {
+      "id": "n-780539ef",
+      "tag": "TR.01",
+      "label": "TR.01",
+      "kind": "source",
+      "children": []
+    },
+    {
+      "id": "n-d5b5f8ae",
+      "tag": "460/220 V",
+      "label": "460/220 V",
+      "kind": "text",
+      "children": []
+    },
+    {
+      "id": "n-4773f179",
+      "tag": "60 Hz",
+      "label": "60 Hz",
+      "kind": "text",
+      "children": []
+    },
+    {
+      "id": "n-5db14448",
+      "tag": "RESERVA",
+      "label": "RESERVA",
+      "kind": "text",
+      "children": []
+    },
+    {
+      "id": "n-07c96919",
+      "tag": "RESERVA",
+      "label": "RESERVA",
+      "kind": "text",
+      "children": []
+    },
+    {
+      "id": "n-f921da9d",
+      "tag": "CSV-42 (VVT-H13-6)",
+      "label": "CSV-42 (VVT-H13-6)",
+      "kind": "text",
+      "children": []
+    },
+    {
+      "id": "n-6b48813c",
+      "tag": "CSV-5 (VVT-F32-05)",
+      "label": "CSV-5 (VVT-F32-05)",
+      "kind": "text",
+      "children": []
+    },
+    {
+      "id": "n-6d25dab7",
+      "tag": "CSV-09 (VVT-F22-9)",
+      "label": "CSV-09 (VVT-F22-9)",
+      "kind": "text",
+      "children": []
+    },
+    {
+      "id": "n-85eab1eb",
+      "tag": "CSV-43 (VVT-H10-5)",
+      "label": "CSV-43 (VVT-H10-5)",
+      "kind": "text",
+      "children": []
+    },
+    {
+      "id": "n-b443b80c",
+      "tag": "CSV-40 (VVT-H04-2)",
+      "label": "CSV-40 (VVT-H04-2)",
+      "kind": "text",
+      "children": []
+    },
+    {
+      "id": "n-bdea56b3",
+      "tag": "CSV-41 (VVT-H07-3)",
+      "label": "CSV-41 (VVT-H07-3)",
+      "kind": "text",
+      "children": []
+    },
+    {
+      "id": "n-106d2459",
+      "tag": "CSV-40 (VVT-H04-1)",
+      "label": "CSV-40 (VVT-H04-1)",
+      "kind": "text",
+      "children": []
+    },
+    {
+      "id": "n-ebf7915b",
+      "tag": "CSV-11 (VVT-F26-11)",
+      "label": "CSV-11 (VVT-F26-11)",
+      "kind": "text",
+      "children": []
+    },
+    {
+      "id": "n-ed1b179f",
+      "tag": "CSV-10 (VVT-F24-10)",
+      "label": "CSV-10 (VVT-F24-10)",
+      "kind": "text",
+      "children": []
+    },
+    {
+      "id": "n-904bfd52",
+      "tag": "CSV-21 (VVT-F34-21)",
+      "label": "CSV-21 (VVT-F34-21)",
+      "kind": "text",
+      "children": []
+    },
+    {
+      "id": "n-04bb994a",
+      "tag": "CSV-22 (VVT-F34-22)",
+      "label": "CSV-22 (VVT-F34-22)",
+      "kind": "text",
+      "children": []
+    },
+    {
+      "id": "n-356944ba",
+      "tag": "CSV-27 (VVT-F22-27)",
+      "label": "CSV-27 (VVT-F22-27)",
+      "kind": "text",
+      "children": []
+    },
+    {
+      "id": "n-2a46d1f0",
+      "tag": "CSV-28 (VVT-F24-28)",
+      "label": "CSV-28 (VVT-F24-28)",
+      "kind": "text",
+      "children": []
+    },
+    {
+      "id": "n-069687e2",
+      "tag": "COMANDO E CONTROLE",
+      "label": "COMANDO E CONTROLE",
+      "kind": "text",
+      "children": []
+    }
+  ]
+}

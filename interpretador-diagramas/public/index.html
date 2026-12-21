@@ -1,0 +1,90 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Interpretador de Diagramas Elétricos</title>
+  <link rel="stylesheet" href="styles.css" />
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/pdf.js/3.11.174/pdf.min.js"></script>
+</head>
+<body>
+  <header class="topbar">
+    <div class="brand">Interpretador de Diagramas (MVP)</div>
+    <div class="controls">
+      <select id="projectSelect"></select>
+      <label class="btn">
+        Carregar PDF
+        <input type="file" id="fileInput" accept="application/pdf" hidden />
+      </label>
+      <label class="btn secondary">
+        Lote PDFs
+        <input type="file" id="batchInput" accept="application/pdf" multiple hidden />
+      </label>
+     <label class="toggle"><input type="checkbox" id="layerNodes" checked /> Nós</label>
+      <label class="toggle"><input type="checkbox" id="layerLines" /> Linhas</label>
+      <label class="toggle"><input type="checkbox" id="layerZones" /> Zonas</label>
+      <label class="toggle"><input type="checkbox" id="layerTexts" /> Textos</label>
+      <button id="reprocessBtn" class="btn secondary">Reprocessar (OCR)</button>
+      <button id="saveBtn" class="btn primary">Salvar Alterações</button>
+      <button id="exportBtn" class="btn secondary">Exportar JSON</button>
+    </div>
+  </header>
+
+  <main class="workspace">
+    <section class="viewer-pane">
+      <div class="canvas-wrapper" id="canvasWrapper">
+        <canvas id="pdfCanvas"></canvas>
+        <svg id="overlaySvg"></svg>
+      </div>
+    </section>
+
+    <aside class="side-pane">
+      <div class="panel">
+        <h3>Metadados do Projeto</h3>
+        <div class="meta-grid">
+          
+          <label>Título <input type="text" id="metaTitle" /></label>
+          <label>Nº Projeto <input type="text" id="metaProjectNumber" /></label>
+          <label>Data <input type="text" id="metaDate" /></label>
+          <label>Anotações do Selo <textarea id="metaSealNotes" rows="3"></textarea></label>
+        </div>
+      </div>
+
+      <div class="panel">
+        <div class="panel-header">
+          <h3>Hierarquia Elétrica</h3>
+          <button id="addNodeBtn" class="btn small">+ Nó Manual</button>
+        </div>
+        <div id="hierarchyTree" class="tree"></div>
+      </div>
+
+      <div class="panel" id="inspectorPanel">
+        <h3>Propriedades do Item</h3>
+        <div id="inspectorEmpty">Selecione um componente no diagrama ou na árvore.</div>
+        <div id="inspectorForm" class="hidden">
+          <label>TAG <input type="text" id="nodeTag" /></label>
+          <label>Rótulo <input type="text" id="nodeLabel" /></label>
+          <label>Tipo
+            <select id="nodeKind">
+              <option value="source">Fonte / QGBT</option>
+              <option value="bus">Barramento</option>
+              <option value="breaker">Disjuntor</option>
+              <option value="disconnector">Seccionadora</option>
+              <option value="switch">Interruptor</option>
+              <option value="load">Circuito / Carga</option>
+              <option value="unknown">Desconhecido</option>
+            </select>
+          </label>
+          <label>Alimentado por (Pai)
+            <select id="nodeParent"></select>
+          </label>
+          <label>Info extra <input type="text" id="nodeExtra" /></label>
+          <button id="deleteNodeBtn" class="btn danger small">Remover Item</button>
+        </div>
+      </div>
+    </aside>
+  </main>
+
+  <script src="app.js"></script>
+</body>
+</html>

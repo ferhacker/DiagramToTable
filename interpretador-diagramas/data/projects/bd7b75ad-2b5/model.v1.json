@@ -1,0 +1,69 @@
+{
+  "meta": {
+    "title": "6051-DU-18141-P     (CL.13 - EL. 222,00 - BL A1 - Diagrama Simplificado - Vertedouro)",
+    "originalName": "6051-DU-18141-P     (CL.13 - EL. 222,00 - BL A1 - Diagrama Simplificado - Vertedouro).pdf",
+    "projectNumber": "6058-DC-05003-P",
+    "date": "24/07/2009",
+    "diagramType": "single-line",
+    "updatedAt": "2026-12-20T22:27:05.923Z",
+    "pageSize": {
+      "width": 842,
+      "height": 595
+    }
+  },
+  "zones": [
+    {
+      "id": "zone-title",
+      "kind": "title_block",
+      "x": 35.5,
+      "y": 56.8,
+      "w": 772.3,
+      "h": 510.1
+    },
+    {
+      "id": "zone-notes",
+      "kind": "annotations",
+      "x": 35.5,
+      "y": 56.8,
+      "w": 772.3,
+      "h": 510.1
+    },
+    {
+      "id": "zone-diagram",
+      "kind": "diagram",
+      "x": 0,
+      "y": 0,
+      "w": 842,
+      "h": 595
+    }
+  ],
+  "nodes": [
+    {
+      "id": "bus-1",
+      "kind": "bus",
+      "tag": "BARRA-1",
+      "label": "Barramento (11 ramais)",
+      "extraInfo": "",
+      "zone": "diagram",
+      "angleDeg": 0,
+      "parentId": null,
+      "bbox": {
+        "x": 82.6,
+        "y": 229.3,
+        "w": 435.29999999999995,
+        "h": 12
+      },
+      "source": "geometry"
+    }
+  ],
+  "edges": [],
+  "hierarchy": [
+    {
+      "id": "bus-1",
+      "tag": "BARRA-1",
+      "label": "Barramento (11 ramais)",
+      "kind": "bus",
+      "children": []
+    }
+  ]
+}

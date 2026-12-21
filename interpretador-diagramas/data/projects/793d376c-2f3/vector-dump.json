@@ -1,0 +1,54 @@
+{
+  "meta": {
+    "title": "3321-DE-15209-P      (Quadro QCC-CD e QCC-CD-B)",
+    "originalName": "3321-DE-15209-P      (Quadro QCC-CD e QCC-CD-B).pdf",
+    "projectNumber": "",
+    "date": "",
+    "diagramType": "single-line",
+    "updatedAt": "2026-12-20T19:24:18.843Z",
+    "pageSize": {
+      "width": 1689.6,
+      "height": 1205.28
+    }
+  },
+  "vectorStats": {
+    "totalOps": 68
+  },
+  "texts": [
+    {
+      "str": "Impresso",
+      "x": 1681.11,
+      "y": 734.55,
+      "w": 71.93,
+      "h": 16.84
+    },
+    {
+      "str": "do",
+      "x": 1681.11,
+      "y": 657.76,
+      "w": 19.45,
+      "h": 16.84
+    },
+    {
+      "str": "SATEDMS",
+      "x": 1681.11,
+      "y": 633.44,
+      "w": 84.56,
+      "h": 16.84
+    },
+    {
+      "str": "em",
+      "x": 1681.11,
+      "y": 544.02,
+      "w": 24.3,
+      "h": 16.84
+    },
+    {
+      "str": "26/6/2024",
+      "x": 1681.11,
+      "y": 514.86,
+      "w": 77.81,
+      "h": 16.84
+    }
+  ]
+}

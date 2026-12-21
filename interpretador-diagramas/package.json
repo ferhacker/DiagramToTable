@@ -1,0 +1,17 @@
+{
+  "name": "interpretador-diagramas-eletricos",
+  "version": "1.1.0",
+  "description": "Extração vetorial com rotação/geometria + fallback OCR rotacionado + overlay de diagnóstico",
+  "main": "server.js",
+  "scripts": {
+    "start": "node server.js"
+  },
+  "dependencies": {
+    "cors": "^2.8.5",
+    "express": "^4.19.2",
+    "multer": "^1.4.5-lts.1",
+    "pdfjs-dist": "^3.11.174",
+    "tesseract.js": "^5.1.1",
+    "uuid": "^9.0.1"
+  }
+}
